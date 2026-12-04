@@ -22,9 +22,9 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abnerbolandim&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+<img height="180em" alt="GitHub stats" src="./profile/stats.svg"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abnerbolandim&layout=compact&langs_count=8&theme=dracula"/>
+<img height="180em" alt="Most used languages" src="./profile/top-langs.svg"/>
 
 </div>
 
@@ -54,21 +54,21 @@
 <div align="center">
 
 <a href="https://github.com/abnerbolandim/Portfolio-Edson">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abnerbolandim&repo=Portfolio-Edson&theme=dracula" />
+  <img alt="Portfolio-Edson" src="./profile/pin-Portfolio-Edson.svg" />
 </a>
 
 <a href="https://github.com/abnerbolandim/CaresApp">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abnerbolandim&repo=CaresApp&theme=dracula" />
+  <img alt="CaresApp" src="./profile/pin-CaresApp.svg" />
 </a>
 
 <br><br>
 
 <a href="https://github.com/abnerbolandim/CaresV2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abnerbolandim&repo=CaresV2&theme=dracula" />
+  <img alt="CaresV2" src="./profile/pin-CaresV2.svg" />
 </a>
 
 <a href="https://github.com/abnerbolandim/Portfolio-Denise">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abnerbolandim&repo=Portfolio-Denise&theme=dracula" />
+  <img alt="Portfolio-Denise" src="./profile/pin-Portfolio-Denise.svg" />
 </a>
 
 </div>
