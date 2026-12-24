@@ -1,108 +1,95 @@
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Abner%20Bolandim&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;C%23+%7C+.NET+%7C+React+%7C+Vue+%7C+TypeScript;Studying+Systems+Analysis+at+UNINTER;Open+to+new+opportunities+🚀)](https://git.io/typing-svg)
-
----
-
-## 👋 About Me
-
-<div align="center">
-
-🚀 Full Stack Developer from Santa Bárbara d'Oeste, SP, Brazil  
-💼 A year of C# and React in production at AlfaTrailer, until November 2026  
-🎓 Studying Systems Analysis and Development at UNINTER  
-🔎 Looking for my next role  
-🌐 Portfolio: [abnerbolandim.vercel.app](https://abnerbolandim.vercel.app)  
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" alt="GitHub stats" src="./profile/stats.svg"/>
-
-<img height="180em" alt="Most used languages" src="./profile/top-langs.svg"/>
-
-</div>
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-<img height="40" alt="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"/>
-<img height="40" alt=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg"/>
-<img height="40" alt="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-<img height="40" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-<img height="40" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-<img height="40" alt="Vue" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"/>
-<img height="40" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"/>
-<img height="40" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"/>
-<img height="40" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-<img height="40" alt="Flutter" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"/>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/abnerbolandim/Portfolio-Edson">
-  <img alt="Portfolio-Edson" src="./profile/pin-Portfolio-Edson.svg" />
-</a>
-
-<a href="https://github.com/abnerbolandim/CaresApp">
-  <img alt="CaresApp" src="./profile/pin-CaresApp.svg" />
-</a>
-
-<br><br>
-
-<a href="https://github.com/abnerbolandim/CaresV2">
-  <img alt="CaresV2" src="./profile/pin-CaresV2.svg" />
-</a>
-
-<a href="https://github.com/abnerbolandim/Portfolio-Denise">
-  <img alt="Portfolio-Denise" src="./profile/pin-Portfolio-Denise.svg" />
-</a>
-
-</div>
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-<a href="mailto:contato.abnerbolandim@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/abnerbolandim">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abnerbolandim/abnerbolandim/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abnerbolandim/abnerbolandim/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/abnerbolandim/abnerbolandim/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img width="100%" alt="Abner Bolandim. Open to work. Full stack developer: C#, .NET, React and TypeScript. Campinas area, Brazil. Remote, hybrid or on-site. English and Spanish." src="./assets/header-light.svg">
 </picture>
 
-</div>
+<p align="center">
+  Junior full stack developer. One year of C# and React in production, now building <a href="https://github.com/abnerbolandim/gestao-oficina">gestao-oficina</a>:<br>
+  a repair shop system with .NET, React, Java and Kubernetes, live online.
+</p>
 
----
+<p align="center">
+  <a href="https://gestao-oficina-gules.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://abnerbolandim.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/abnerbolandim"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:contato.abnerbolandim@gmail.com"><b>Email</b></a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=120&section=footer" />
+<br>
+
+## Featured project
+
+### [gestao-oficina](https://github.com/abnerbolandim/gestao-oficina)
+
+A management system for a car repair shop: customers, vehicles, parts stock, service orders and appointments. When a service order is completed, a Java service builds a PDF receipt and sends it by email.
+
+<a href="https://gestao-oficina-gules.vercel.app"><img width="100%" alt="Dashboard of gestao-oficina with monthly revenue, weekly chart, orders waiting the longest and parts running low" src="https://raw.githubusercontent.com/abnerbolandim/gestao-oficina/main/docs/screenshots/resumo.png"></a>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Back end</b><br>
+      C# and ASP.NET Core (.NET 10), Entity Framework Core and PostgreSQL. JWT login with roles, rate limiting and an audit trail.
+    </td>
+    <td width="50%" valign="top">
+      <b>Front end</b><br>
+      React and TypeScript, with real-time updates over SignalR. Works on desktop and phone.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Messaging</b><br>
+      RabbitMQ with the outbox pattern, consumed by a Java / Spring Boot service that sends PDF receipts.
+    </td>
+    <td valign="top">
+      <b>Quality and security</b><br>
+      240+ automated tests and security checks on every push: CodeQL, OWASP ZAP, Trivy and Gitleaks.
+    </td>
+  </tr>
+</table>
+
+<sub>Runs on Docker and Kubernetes, with CI/CD on GitHub Actions. The demo uses free servers, so the first visit can take about a minute to wake up.</sub>
+
+<br>
+
+## Other work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/abnerbolandim/Portfolio-AbnerBolandim"><b>Portfolio</b></a><br>
+      <sub>Vue 3 · TypeScript</sub><br><br>
+      A departure board design, in Portuguese and English, with dark mode and tests.<br><br>
+      <a href="https://abnerbolandim.vercel.app">Open site</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/abnerbolandim/CaresApp"><b>Cares</b></a><br>
+      <sub>Flutter · Firebase</sub><br><br>
+      My final project at ETEC, built with a classmate: an app to find caregivers by neighborhood or city.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/abnerbolandim/CaresV2"><b>Cares website</b></a><br>
+      <sub>HTML · CSS · JavaScript</sub><br><br>
+      The website that presents the Cares project.<br><br>
+      <a href="https://cares-app.vercel.app">Open site</a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img width="100%" alt="Tech stack: C#, .NET, Java, Spring Boot, PHP, Laravel, React, TypeScript, JavaScript, Vue.js, HTML, CSS, PostgreSQL, SQL Server, RabbitMQ, Docker, Kubernetes and GitHub Actions." src="./assets/stack-light.svg">
+</picture>
+
+<br>
+
+## Background
+
+- **Junior full stack developer** at AlfaTrailer, Portugal (Oct 2025 – Nov 2026): C# and React on an internal app for inventory, time tracking and support tickets.
+- **Full stack development intern** at Varixx (2023): PHP, Laravel, C# and SQL Server.
+- Studying **Systems Analysis and Development** at UNINTER.
+- English and Spanish (upper intermediate).
