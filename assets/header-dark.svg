@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
 <title id="t">Abner Bolandim</title>
-<desc id="d">Full stack developer working with C#, .NET, React and TypeScript. Based in the Campinas area, Brazil. Open to remote, hybrid or on-site work. Speaks English and Spanish.</desc>
+<desc id="d">Full stack developer working with C#, .NET, React and TypeScript. </desc>
 <defs>
-<clipPath id="card"><rect width="1200" height="360" rx="24"/></clipPath>
+<clipPath id="card"><rect width="1200" height="260" rx="24"/></clipPath>
 <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff"/></pattern>
 <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-700" y1="0" x2="0" y2="0">
@@ -14,39 +14,27 @@
 text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Roboto, Arial, sans-serif}
 .name{font-size:84px;font-weight:800;letter-spacing:-2px;text-anchor:middle}
 .role{font-size:26px;font-weight:500;fill:#a1a1b0;text-anchor:middle}
-.chip{font-size:16px;font-weight:600;fill:#ffffff;text-anchor:middle}
-.badge{font-size:15px;font-weight:700;fill:#ffffff}
 .up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
 .b1{animation:drift1 16s ease-in-out infinite alternate}
 .b2{animation:drift2 19s ease-in-out infinite alternate}
 .b3{animation:drift3 23s ease-in-out infinite alternate}
-.dot{animation:pulse 2.2s ease-in-out infinite}
-.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.2s ease-out infinite}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes drift1{to{transform:translate(220px,60px)}}
 @keyframes drift2{to{transform:translate(-260px,-40px)}}
 @keyframes drift3{to{transform:translate(160px,-70px)}}
-@keyframes pulse{50%{opacity:.55}}
-@keyframes ring{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(2.6)}}
-@media (prefers-reduced-motion:reduce){.up,.b1,.b2,.b3,.dot,.ring{animation:none}}
+@media (prefers-reduced-motion:reduce){.up,.b1,.b2,.b3{animation:none}}
 </style>
 <g clip-path="url(#card)">
-<rect width="1200" height="360" fill="#0b0b10"/>
+<rect width="1200" height="260" fill="#0b0b10"/>
 <g filter="url(#blur)" opacity="0.5">
 <circle class="b1" cx="230" cy="90" r="190" fill="#f97316"/>
 <circle class="b2" cx="980" cy="300" r="210" fill="#8b5cf6"/>
 <circle class="b3" cx="640" cy="-40" r="150" fill="#ec4899"/>
 </g>
-<rect width="1200" height="360" fill="url(#dots)" opacity="0.06"/>
+<rect width="1200" height="260" fill="url(#dots)" opacity="0.06"/>
 </g>
-<rect x=".5" y=".5" width="1199" height="359" rx="24" fill="none" stroke="#23232d"/>
-<g class="up" style="animation-delay:.1s">
-<rect x="520" y="40" width="160" height="34" rx="17" fill="#16161f" stroke="#2c2c38"/>
-<circle class="ring" cx="544" cy="57" r="5" fill="#4ade80"/>
-<circle class="dot" cx="544" cy="57" r="5" fill="#4ade80"/>
-<text class="badge" x="558" y="62">Open to work</text>
-</g>
-<text class="name up" x="600" y="168" fill="url(#shine)" style="animation-delay:.3s">Abner Bolandim</text>
-<text class="role up" x="600" y="220" style="animation-delay:.6s">Full stack developer · C# · .NET · React · TypeScript</text>
-<g class="up" style="animation-delay:0.90s"><rect x="231.89999999999998" y="262" width="237.4" height="38" rx="19" fill="#16161f" stroke="#2c2c38"/><text class="chip" x="350.59999999999997" y="287">Campinas area, Brazil</text></g><g class="up" style="animation-delay:1.05s"><rect x="481.29999999999995" y="262" width="275" height="38" rx="19" fill="#16161f" stroke="#2c2c38"/><text class="chip" x="618.8" y="287">Remote · Hybrid · On-site</text></g><g class="up" style="animation-delay:1.20s"><rect x="768.3" y="262" width="199.8" height="38" rx="19" fill="#16161f" stroke="#2c2c38"/><text class="chip" x="868.1999999999999" y="287">English &amp; Spanish</text></g>
+<rect x=".5" y=".5" width="1199" height="259" rx="24" fill="none" stroke="#23232d"/>
+<text class="name up" x="600" y="138" fill="url(#shine)" style="animation-delay:.3s">Abner Bolandim</text>
+<text class="role up" x="600" y="192" style="animation-delay:.6s">Full stack developer · C# · .NET · React · TypeScript</text>
+
 </svg>
